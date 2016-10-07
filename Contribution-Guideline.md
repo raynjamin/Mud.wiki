@@ -1,0 +1,1 @@
+Please do not push to master. Create remotes for any work you do and submit pull requests and assign me. That's basically the only rule.
